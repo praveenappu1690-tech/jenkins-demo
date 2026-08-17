@@ -5,6 +5,6 @@ echo "Jenkins Automatic Build"
 echo "================================"
 
 echo "Hello from Jenkins!"
-echo "Code was successfully pulled from GitHub."
-echo "Automatic build is working."
+echo "New code committed to GitHub."
+echo "Jenkins automatic build test."
 echo "Build completed successfully."
